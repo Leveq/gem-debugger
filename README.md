@@ -219,7 +219,7 @@ useFrame((state, delta) => {
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/gem-debugger.git
+git clone https://github.com/Leveq/gem-debugger.git
 cd gem-debugger
 
 # Install dependencies
@@ -294,8 +294,8 @@ MIT License - feel free to use this code for learning or in your own projects.
 
 ## 🔗 Links
 
-- **Live Demo**: [https://leveq.dev/diamond-debug]
-- **Portfolio**: [[Your portfolio URL](https://leveq.dev/)]
+- **Live Demo**: [https://leveq.dev/diamond-debug](https://leveq.dev/diamond-debug)
+- **Portfolio**: [https://leveq.dev/](https://leveq.dev/)
 - **GitHub**: [@Leveq](https://github.com/Leveq)
 
 ## 🙏 Acknowledgments
@@ -307,4 +307,4 @@ MIT License - feel free to use this code for learning or in your own projects.
 
 ---
 
-Built with ❤️ by [Kacy L] | [2026]
+Built with ❤️ by Kacy L | 2026
